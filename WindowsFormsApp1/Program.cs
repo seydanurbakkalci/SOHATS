@@ -1,0 +1,24 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+
+namespace SOHATS
+{
+    internal static class Program
+    {
+        
+        [STAThread]
+        static void Main()
+        {
+            Console.WriteLine("hosgeldınız");
+            LoginForm form = new LoginForm();
+            form.ShowDialog();
+          
+
+           
+        }
+    }
+}
